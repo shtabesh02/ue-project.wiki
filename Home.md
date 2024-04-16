@@ -30,6 +30,22 @@ Welcome to the ue-project wiki!
 * Users should be able to update menu items on their restaurants.
 * Users should be able to delete menu items from their restaurants.
 
+## Backend APIs MenuItems feature:
+
+
+### View Menu Items
+- GET /api/menu-items
+
+### Add Menu Item
+- POST /api/menu-items
+
+### Update Menu Item
+- PUT /api/menu-items/:id
+
+### Delete Menu Item
+- DELETE /api/menu-items/:id
+
+
 ## Shopping Cart
 * Users should be able to view all products added to their cart.
 * Users should be able to add products to their shopping cart.

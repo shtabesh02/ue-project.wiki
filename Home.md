@@ -30,7 +30,7 @@ Welcome to the ue-project wiki!
 * Users should be able to update menu items on their restaurants.
 * Users should be able to delete menu items from their restaurants.
 
-## Backend APIs MenuItems feature:
+## Backend APIs for `MenuItems` feature:
 
 
 ### View Menu Items
